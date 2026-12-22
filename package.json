@@ -1,0 +1,26 @@
+{
+  "name": "restaurant-page",
+  "version": "1.0.0",
+  "description": "Dynamic restaurant website built with vanilla JavaScript, ES6 modules, and Webpack as part of The Odin Project curriculum.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/den3099/restaurant-page.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/den3099/restaurant-page/issues"
+  },
+  "homepage": "https://github.com/den3099/restaurant-page#readme",
+  "devDependencies": {
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
+  }
+}
