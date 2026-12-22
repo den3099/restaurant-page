@@ -20,7 +20,3 @@ nav.addEventListener("click", (event) => {
         console.log("Click ABOUT!");
     }
 });
-
-const text1 = document.createElement("p");
-text1.textContent = "RESTAURANT PAGE";
-content.appendChild(text1);
