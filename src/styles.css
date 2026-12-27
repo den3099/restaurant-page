@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: rgb(255, 255, 150);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.25rem;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-rows: 70px 1fr;
+    grid-template-columns: minmax(1.25rem, 1fr) minmax(max-content, 800px) minmax(1.25rem, 1fr);
+}
+
+header {
+    background-color: rgb(150, 0, 0);
+    grid-row: 1;
+    grid-column: 1 / -1;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: grid;
+    grid-template-columns: subgrid;
+    align-items: end;
+    padding: 0 1rem;
+}
+
+nav {
+    grid-column: 2;
+    justify-self: center;
+    display: flex;
+    gap: 1rem;
+}
+
+nav button {
+    font-size: 1.5rem;
+    padding: 0.5rem 1.25rem;
+    background-color: #ffffff;
+    border-radius: 16px 16px 0px 0px;
+    border-bottom: none;
+    box-shadow: 2px -2px 6px rgba(0, 0, 0, 0.35);
+}
+
+#content {
+    background-color: #ffffff;
+    grid-row: 2;
+    grid-column: 2;
+    contain: inline-size;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+    border: 1px solid #000000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#content {
+    background-color: #ffffff;
+    grid-row: 2;
+    grid-column: 2;
+    contain: inline-size;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+    border: 1px solid #000000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#content > p {
+    text-align: center;
+}
+
+#welcome-message {
+    font-size: 2rem;
+    margin-top: auto;
+}
+
+#restaurant-name {
+    font-size: 3rem;
+    font-style: italic;
+    margin-bottom: auto;
+}
+
+.picture {
+    max-width: 100%;
+    max-height: 400px;
+    width: auto;
+    height: auto;
+    display: block;
+}
+
+#content ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.price {
+    white-space: nowrap;
+}

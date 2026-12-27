@@ -45,6 +45,8 @@ function menuPage (div) {
     menuList.appendChild(menuItem2);
     menuList.appendChild(menuItem3);
 
+    div.className = "";
+    div.classList.add("menu");
     div.appendChild(menuList);
 }
 
